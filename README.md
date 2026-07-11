@@ -11,6 +11,7 @@ Building AI-driven healthcare solutions with a focus on early Alzheimer's diseas
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3500&pause=1000&color=6A5ACD&center=true&vCenter=true&width=700&lines=Healthcare+AI+Researcher;AAIC+2026+Poster+Presenter;Machine+Learning+Engineer;Building+AI+for+Clinical+Impact" />
 </p>
+
 ## 🏆 Highlights
 
 - 🏆 **AAIC 2026 Poster Presenter** — Alzheimer's Association International Conference
